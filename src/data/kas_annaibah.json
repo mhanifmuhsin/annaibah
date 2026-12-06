@@ -730,5 +730,11 @@
     "in": 0,
     "out": 1075000,
     "desc": "Manaqib"
+  },
+  {
+    "date": "2026-12-02",
+    "in": 80000,
+    "out": 0,
+    "desc": "Ahmad Faishal"
   }
 ]
