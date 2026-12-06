@@ -718,5 +718,17 @@
     "in": 100000,
     "out": 0,
     "desc": "A Wawan"
+  },
+  {
+    "date": "2026-11-28",
+    "in": 200000,
+    "out": 0,
+    "desc": "Muhamad Hanif Muhsin"
+  },
+  {
+    "date": "2026-11-28",
+    "in": 0,
+    "out": 1075000,
+    "desc": "Manaqib"
   }
 ]
