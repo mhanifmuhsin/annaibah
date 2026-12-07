@@ -1746,5 +1746,17 @@
     "in": 0,
     "out": 693000,
     "desc": "USAMA Bulan Oktober 2026"
+  },
+  {
+    "date": "2026-12-07",
+    "in": 38000,
+    "out": 0,
+    "desc": "Muhamad Hanif Muhsin"
+  },
+  {
+    "date": "2026-12-07",
+    "in": 38000,
+    "out": 0,
+    "desc": "Teh Indri"
   }
 ]
