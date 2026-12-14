@@ -1569,5 +1569,23 @@
     "in": 0,
     "out": 61000,
     "desc": "DKM Annaibah (H.Agus Sopandi)"
+  },
+  {
+    "date": "2026-12-14",
+    "in": 50000,
+    "out": 0,
+    "desc": "Hj. Imas Hasanah (Marbot)"
+  },
+  {
+    "date": "2026-12-14",
+    "in": 30000,
+    "out": 0,
+    "desc": "Hj. Imas Hasanah (Ceu Ati)"
+  },
+  {
+    "date": "2026-12-14",
+    "in": 100000,
+    "out": 0,
+    "desc": "Hj. Imas Hasanah Manaqib Al-Maslul"
   }
 ]
