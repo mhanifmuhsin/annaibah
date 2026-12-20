@@ -610,5 +610,11 @@
     "in": 510000,
     "out": 0,
     "desc": "Kencleng"
+  },
+  {
+    "date": "2026-12-20",
+    "in": 0,
+    "out": 6000,
+    "desc": "Save to bank admin bri link"
   }
 ]
