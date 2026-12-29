@@ -1866,5 +1866,11 @@
     "in": 0,
     "out": 693000,
     "desc": "USAMA Bulan Desember 2026"
+  },
+  {
+    "date": "2027-01-01",
+    "in": 38000,
+    "out": 0,
+    "desc": "Muhamad Hanif Muhsin"
   }
 ]

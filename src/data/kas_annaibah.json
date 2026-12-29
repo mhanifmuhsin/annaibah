@@ -778,5 +778,11 @@
     "in": 0,
     "out": 875000,
     "desc": "Manaqib"
+  },
+  {
+    "date": "2027-01-01",
+    "in": 240000,
+    "out": 0,
+    "desc": "Muhamad Hanif Muhsin"
   }
 ]
